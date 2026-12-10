@@ -1,0 +1,20 @@
+{
+  "name": "formulaic",
+  "package": "formulaic",
+  "version": "1.0.0",
+  "title": "مكتبة formulaic للغة APL",
+  "description": "مكتبة formulaic للغة APL. كلمات عربية للغة APL تلف حزمة formulaic.",
+  "entry": "formulaic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "formulaic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "formulaic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-formulaic"
+}
