@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة formulaic للغة APL
 
 مكتبة formulaic للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `formulaic`.
